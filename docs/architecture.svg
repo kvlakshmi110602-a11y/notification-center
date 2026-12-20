@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300" role="img" aria-label="Notification Center architecture flowchart">
+<style>text{font-family:system-ui,sans-serif;font-size:15px;fill:#16130e}.small{font-size:12px;fill:#555}.box{fill:#f6f4ef;stroke:#16130e;stroke-width:1.5}.hot{fill:#c8102e}.hottext{fill:#fff;font-weight:700}line{stroke:#16130e;stroke-width:1.5;marker-end:url(#a)}</style>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#16130e"/></marker></defs>
+<rect width="980" height="300" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" font-weight="700">Notification Center — delivery flow</text>
+<g>
+<rect class="box" x="24" y="70" width="170" height="72" rx="10"/><text x="44" y="100">Inbox UI</text><text class="small" x="44" y="122">React + Redux</text>
+<rect class="box" x="244" y="70" width="190" height="72" rx="10"/><text x="264" y="100">REST API</text><text class="small" x="264" y="122">Node.js · validate</text>
+<rect class="box hot" x="484" y="70" width="220" height="72" rx="10"/><text class="hottext" x="504" y="100">Delivery engine</text><text class="hottext" x="504" y="122" font-size="12">off → channels → quiet → digest</text>
+<rect class="box" x="754" y="70" width="200" height="72" rx="10"/><text x="774" y="100">Decision + reason</text><text class="small" x="774" y="122">now / held / digest / suppressed</text>
+<line x1="194" y1="106" x2="240" y2="106"/><line x1="434" y1="106" x2="480" y2="106"/><line x1="704" y1="106" x2="750" y2="106"/>
+<rect class="box" x="754" y="190" width="200" height="72" rx="10"/><text x="774" y="220">Unread badge</text><text class="small" x="774" y="242">counts from one core</text>
+<rect class="box" x="484" y="190" width="220" height="72" rx="10"/><text x="504" y="220">Preferences</text><text class="small" x="504" y="242">channels · frequency · quiet hours</text>
+<rect class="box" x="244" y="190" width="190" height="72" rx="10"/><text x="264" y="220">Digest preview</text><text class="small" x="264" y="242">grouped unread items</text>
+<line x1="854" y1="142" x2="854" y2="186"/><line x1="750" y1="226" x2="708" y2="226"/><line x1="480" y1="226" x2="438" y2="226"/>
+</g></svg>
